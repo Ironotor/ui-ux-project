@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My posts</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../tracker.js"></script>
+    <script>
+        function EditPost(){
+            window.location.replace("../edit/index.html")
+        }
+        function GoBack(){
+            window.location.replace("../account/index.html");
+        }
+    </script>
+    <style>
+        #back{
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<header>
+    <h1>
+        My posts
+    </h1>
+</header>
+<nav>
+    <a href="../index.html">
+        <div class="logo-container">
+                <img src="../assets/logo.png">
+        </div>
+    </a>
+    <div class="options-container">
+        <a href="../account/index.html">
+            <div class="icon profile-icon">
+            <img src="../assets/person-circle.svg" alt="">
+        </div>
+        </a>
+        <div class="icon settings-icon" onclick="TrackError()">
+            <img src="../assets/gear-fill.svg" alt="">
+        </div>
+        <div class="icon messages-icon" onclick="TrackError()">
+            <img src="../assets/envelope-fill.svg" alt="">
+        </div>
+    </div>
+</nav>
+<body>
+    <main>
+        <div class="content">
+            <div class="search-container">
+                <h3>
+                    Search my posts
+                </h3>
+                <input id="back" type="button" value="Back" onclick="TrackError(), GoBack()">
+                <input class="search-box" type="text" name="search" id="search">
+                <div class="post-container">
+                    <div id="post-list">
+                        <div class="post" onclick="EditPost()">
+                            <h4>Test Post</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent velit nisi, ultricies vitae felis sit amet, scelerisque accumsan odio. Nam dapibus odio in velit lobortis consequat. Morbi quis orci vehicula, aliquet nunc ut, molestie dui. In in lacus ultrices, mollis elit non, bibendum leo. Donec vehicula felis ut quam pulvinar cursus...</p>
+                            <div class="tags">tags:<a>tag1</a><a>tag2</a></div>
+                        </div>
+                        <div class="post" onclick="EditPost()">
+                            <h4>Test Post</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent velit nisi, ultricies vitae felis sit amet, scelerisque accumsan odio. Nam dapibus odio in velit lobortis consequat. Morbi quis orci vehicula, aliquet nunc ut, molestie dui. In in lacus ultrices, mollis elit non, bibendum leo. Donec vehicula felis ut quam pulvinar cursus...</p>
+                            <div class="tags"><p>tags:</p><a>tag1</a><a>tag2</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

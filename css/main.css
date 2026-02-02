@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+:root {
+  --nav-width: 50px;
+  --header-height: 50px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    display: block;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: var(--header-height);
+    background-color: #eeeeee;
+    position: fixed;
+    width: 100vw;
+    z-index: 999;
+    text-align: center;
+    padding-left: calc(var(--nav-width)/2);
+    filter: drop-shadow(0px 0px 10px black);
+}
+nav{
+    background-color: #a4a4a4;
+    position: fixed;
+    width: var(--nav-width);
+    height: 100vh;
+    z-index: 1000;
+    filter: drop-shadow(0px 0px 5px black);
+}
+.logo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eeeeee;
+    width: var(--nav-width);
+    height: var(--header-height);
+}
+.icon{
+    padding: 7px;
+}
+nav img{
+    width: 100%;
+}
+
+main{
+    padding-left: calc(var(--nav-width));
+    padding-top: calc(var(--header-height));
+    background-color: #787878;
+}
+h3{
+    text-align: center;
+    background-color: #b20838;
+    color: white;
+    padding: 5px;
+    margin: 5px 0px 5px 0px;
+}
+.content{
+    max-width: 550px;
+    margin: auto;
+    background-color: #eeeeee;
+    min-height: calc(100vh - var(--header-height));
+    filter: drop-shadow(0px 0px 5px black);
+    padding-top: 5px;
+}
+.categories-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #fff;
+}
+.categories-list a{
+    display: block;
+    width: max-content;
+    padding: 10px;
+    margin: 0.5em;
+    background-color: #eeeeee;
+    border-radius: 0.5em;
+}
+.post{
+    display: block;
+    background-color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+.post h4{
+    background-color: #fff;
+    padding: 5px;
+    text-align: center;
+}
+.post .tags{
+    display: flex;
+    align-items: center;
+    background-color: #a4a4a4;
+    padding: 5px;
+}
+.tags a{
+    display: block;
+    background-color: #eeeeee;
+    border-radius: 0.5em;
+    padding: 3px;
+    margin: 0px 0px 0px 5px;
+}
+.add-post{
+    position: fixed;
+    bottom: 15px;
+    left: 50vw;
+    color: white;
+    font-size: 2em;
+    border-radius: 100%;
+    background-color: #b20838;
+    filter: drop-shadow(0px 0px 3px black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    cursor: none;
+}
+textarea{
+    display: block;
+    width: -webkit-fill-available;
+    height: 200px;
+    padding: 5px;
+}
+input[type="text"], textarea{
+    border: #787878 3px solid;
+    border-radius: 0.25em;
+}
+input[type="button"]{
+    background-color: #b20838;
+    border: none;
+    border-radius: 0.5em;
+    color: white;
+    padding: 5px;
+    font-weight: bold;
+}
+label{
+    background-color: #b20838;
+    color: white;
+    display: block;
+    padding: 2px;
+    font-weight: bold;
+    text-align: center;
+}
+.label-top{
+    border-radius: 0.5em 0.5em 0 0;
+}
+.label-left{
+    border-radius: 0.5em 0 0 0.5em;
+    display: flex;
+    align-items: center;
+}
+.tags-area{
+    display: flex;
+}
+#tags{
+    flex-grow: 1;
+    padding: 5px;
+}
+#title{
+    text-align: center;
+    padding: 5px 0px;
+}
+form div{
+    margin-bottom: 10px;
+}
+.form-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-title label, .form-title input{
+    width: 200px;
+}
+.form-submits{
+    display: flex;
+    justify-content: space-between;
+}
+.new-post{
+    padding: 10px;
+}
+.account-options{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    min-height: calc((100vh - 10px) - var(--header-height));
+}
+.option-button{
+    text-align: center;
+    width: 90%;
+    max-width: 60vw;
+    color: white;
+    background-color: #b20838;
+    padding: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 0.5em;
+    margin-bottom: calc(5px + 5vh);
+}
+.logout{
+    background-color: #f5821f;
+    margin-top: calc(5px + 5vh);
+}
+hr{
+    width: 100%;
+    border: 1px solid #780032;
+}
+.search-box{
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 300px;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../tracker.js"></script>
+    <script>
+        function PostsClick(){
+            window.location.replace("../myposts/index.html");
+        }
+    </script>
+</head>
+<header>
+    <h1>
+        Profile
+    </h1>
+</header>
+<nav>
+    <a href="../index.html">
+        <div class="logo-container">
+                <img src="../assets/logo.png">
+        </div>
+    </a>
+    <div class="options-container">
+        <a href="../account/index.html">
+            <div class="icon profile-icon">
+            <img src="../assets/person-circle.svg" alt="">
+        </div>
+        </a>
+        <div class="icon settings-icon" onclick="TrackError()">
+            <img src="../assets/gear-fill.svg" alt="">
+        </div>
+        <div class="icon messages-icon" onclick="TrackError()">
+            <img src="../assets/envelope-fill.svg" alt="">
+        </div>
+    </div>
+</nav>
+<body>
+    <main>
+        <div class="content">
+            <div class="account-options">
+                <div class="option-button" onclick="TrackError()">
+                    My Activity
+                </div>
+                <div class="option-button" onclick="PostsClick()">
+                    My Posts
+                </div>
+                <div class="option-button" onclick="TrackError()">
+                    Personal Details
+                </div>
+                <div class="option-button" onclick="TrackError()">
+                    Privacy
+                </div>
+                <hr>
+                <div class="option-button logout" onclick="TrackError()">
+                    Logout
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

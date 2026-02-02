@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in Math</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../tracker.js"></script>
+    <script>
+        function GoBack(){
+            window.location.replace("../browse/index.html");
+        }
+    </script>
+</head>
+<header>
+    <h1>
+        Post in Math
+    </h1>
+</header>
+<nav>
+    <a href="../index.html">
+        <div class="logo-container">
+                <img src="../assets/logo.png">
+        </div>
+    </a>
+    <div class="options-container">
+        <a href="../account/index.html">
+            <div class="icon profile-icon">
+            <img src="../assets/person-circle.svg" alt="">
+        </div>
+        </a>
+        <div class="icon settings-icon" onclick="TrackError()">
+            <img src="../assets/gear-fill.svg" alt="">
+        </div>
+        <div class="icon messages-icon" onclick="TrackError()">
+            <img src="../assets/envelope-fill.svg" alt="">
+        </div>
+    </div>
+</nav>
+<body>
+    <main>
+        <div class="content">
+            <h3>
+                New Post in Math
+            </h3>
+            <div class="new-post">
+                <form>
+                    <input type="button" value="Back" onclick="TrackError(), GoBack()">
+                    <div class="form-title">
+                        <label class="label-top" for="title">Title: </label>
+                        <input type="text" id="title">
+                    </div>
+                    <div>
+                        <label class="label-top" for="content">Content</label>
+                        <textarea name="content-textarea" id="content"></textarea>
+                    </div>
+                    <div class="tags-area">
+                        <label class="label-left" for="title">Tags: </label>
+                        <input type="text" id="tags">
+                    </div>
+                    <div class="form-submits">
+                        <input type="button" value="Save Draft" onclick="TrackError()">
+                        <input type="button" value="Post" onclick="FinishTest()">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

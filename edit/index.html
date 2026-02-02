@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in Math</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../tracker.js"></script>
+    <script>
+        function GoBack(){
+            window.location.replace("../myposts/index.html");
+        }
+    </script>
+</head>
+<header>
+    <h1>
+        Edit post
+    </h1>
+</header>
+<nav>
+    <a href="../index.html">
+        <div class="logo-container">
+                <img src="../assets/logo.png">
+        </div>
+    </a>
+    <div class="options-container">
+        <a href="../account/index.html">
+            <div class="icon profile-icon">
+            <img src="../assets/person-circle.svg" alt="">
+        </div>
+        </a>
+        <div class="icon settings-icon" onclick="TrackError()">
+            <img src="../assets/gear-fill.svg" alt="">
+        </div>
+        <div class="icon messages-icon" onclick="TrackError()">
+            <img src="../assets/envelope-fill.svg" alt="">
+        </div>
+    </div>
+</nav>
+<body>
+    <main>
+        <div class="content">
+            <h3>
+                Edit Test Post
+            </h3>
+            <div class="new-post">
+                <form>
+                    <input type="button" value="Back" onclick="TrackError(), GoBack()">
+                    <div class="form-title">
+                        <label class="label-top" for="title">Title: </label>
+                        <input type="text" id="title" value="Test Post">
+                    </div>
+                    <div>
+                        <label class="label-top" for="content">Content</label>
+                        <textarea name="content-textarea" id="content">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent velit nisi, ultricies vitae felis sit amet, scelerisque accumsan odio. Nam dapibus odio in velit lobortis consequat. Morbi quis orci vehicula, aliquet nunc ut, molestie dui. In in lacus ultrices, mollis elit non, bibendum leo. Donec vehicula felis ut quam pulvinar cursus...
+                        </textarea>
+                    </div>
+                    <div class="tags-area">
+                        <label class="label-left" for="title">Tags: </label>
+                        <input type="text" id="tags" value="tag1, tag2">
+                    </div>
+                    <div class="form-submits">
+                        <input type="button" value="Cancel" onclick="TrackError()">
+                        <input type="button" value="Save Changes" onclick="FinishTest()">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
